@@ -1,0 +1,8 @@
+{
+  "name": "Libertação Terapêutica - Daiane Brasil",
+  "description": "Página de vendas profissional para sessão terapêutica de libertação de relacionamentos narcisistas.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
